@@ -1,0 +1,519 @@
+{
+  "AI Engineer": {
+    "count": 1,
+    "top_skills": [
+      "Python",
+      "AWS",
+      "Git",
+      "C++",
+      "Go",
+      "Data Science",
+      "Artificial Intelligence",
+      "Computer Vision",
+      "LLM",
+      "RAG"
+    ],
+    "examples": [
+      "AI Engineer (Computer Vision, 1-2 Yoe)"
+    ]
+  },
+  "Accountant": {
+    "count": 44,
+    "top_skills": [
+      "Tax",
+      "Audit",
+      "AR/AP",
+      "Communication",
+      "Excel",
+      "MISA",
+      "VAT",
+      "Invoice",
+      "Banking",
+      "Financial Reporting",
+      "Payroll",
+      "SAP"
+    ],
+    "examples": [
+      "Kế Toán Thuế / Kế Toán Tổng Hợp (Ưu Tiên Tiếng Trung Giao Tiếp)",
+      "Kế Toán Viên/Kế Toán Thu Chi Xuất Nhập Tồn (2 Năm KN) Lương Upto 12 Triệu - Đi Làm Ngay",
+      "Chuyên Viên Kế Toán Công Nợ Phải Thu - Vinmec Ocean Park 2",
+      "Kế Toán Trưởng - Lương Lên Tới 30 Triệu/ Tháng",
+      "Kế Toán Kho (Kế Toán Quản Lý Hàng Hóa)"
+    ]
+  },
+  "Auditor": {
+    "count": 3,
+    "top_skills": [
+      "Audit",
+      "Communication",
+      "AutoCAD",
+      "Project Management",
+      "Construction",
+      "Electrical Engineering",
+      "Investment",
+      "Excel",
+      "Tax"
+    ],
+    "examples": [
+      "Kỹ Thuật Viên Kiểm Toán Dự Án",
+      "Internal Audit Manager",
+      "Audit Senior - Trưởng Nhóm Kiểm Toán"
+    ]
+  },
+  "Backend Developer": {
+    "count": 5,
+    "top_skills": [
+      "Java",
+      "SQL",
+      "Backend",
+      "Data Science",
+      "REST API",
+      "JavaScript",
+      "TypeScript",
+      "NodeJS",
+      "NoSQL",
+      "Frontend",
+      "Python",
+      "Git"
+    ],
+    "examples": [
+      "Junior Backend Developer (Node.Js) (Không Yêu Cầu Tiếng Anh, Nghỉ T7,CN) - Lương Upto 25 Triệu",
+      "Senior Backend Developer (Node.Js) (Không Yêu Cầu Tiếng Anh, Nghỉ T7,CN) - Lương Upto 50 Triệu/Tháng",
+      "Backend Java Engineer",
+      "Senior Backend Developer (Golang, Java/C++) Lương Từ 20-30 Triệu, Tại Hồ Chí Minh, Đi Làm Ngay",
+      "Backend Python Developer For AI Agent Development Project"
+    ]
+  },
+  "Business Analyst": {
+    "count": 12,
+    "top_skills": [
+      "Communication",
+      "SQL",
+      "Banking",
+      "Figma",
+      "Data Science",
+      "REST API",
+      "Data Analysis",
+      "Go",
+      "MISA",
+      "AR/AP",
+      "Illustrator",
+      "UI/UX Design"
+    ],
+    "examples": [
+      "Chuyên Viên Phân Tích Nghiệp Vụ - Sản Phẩm BankHub (Phỏng Vấn Trước Tết - Đi Làm Sau Tết)",
+      "Chuyên Viên Business Analyst - Hồ Chí Minh, Hà Nội Thu Nhập Từ 12 - 20 Triệu + Thưởng Dự Án",
+      "Senior PO/BA",
+      "Business Analyst (Banking, Securities)",
+      "Business Analyst"
+    ]
+  },
+  "Customer Service": {
+    "count": 27,
+    "top_skills": [
+      "Customer Service",
+      "Communication",
+      "Payroll",
+      "Training",
+      "Electrical Engineering",
+      "Contract Negotiation",
+      "Operations",
+      "Policy",
+      "CRM",
+      "Lead Generation",
+      "Human Resources",
+      "Invoice"
+    ],
+    "examples": [
+      "Chăm Sóc Khách Hàng Sàn TMĐT Tiếng Nhật ( N1 Hoặc N2  ) - Thu Nhập Đến 23 Triệu2",
+      "Nhân Viên Hỗ Trợ Khách Hàng  App Du Lịch - Không Áp KPI Thuần CSKH  - Thu Nhập Đến 12 Triệu",
+      "Kỹ Sư Dịch Vụ Kỹ Thuật CSKH",
+      "Nhân Viên Kinh Doanh (Sale Tour Outbound) [Hà Nội] - Thu Nhập 10-15 Triệu, Có Kinh Nghiệm Mảng Dịch Vụ/ Telesales Là 1 Lợi Thế",
+      "Chăm Sóc Khách Hàng Đặt Vé Máy Bay/ Customer Service/ Nhân Viên Hỗ Trợ Đặt Vé Máy Bay -BIết Tiếng Anh - Lương 10-13 Triệu/ Tháng - Quận 12 - Nhận Việc Ngay"
+    ]
+  },
+  "Data Analyst": {
+    "count": 24,
+    "top_skills": [
+      "Communication",
+      "Customer Service",
+      "Payroll",
+      "Negotiation",
+      "Lead Generation",
+      "Contract Negotiation",
+      "CRM",
+      "SQL",
+      "AWS",
+      "Python",
+      "Java",
+      "Data Analysis"
+    ],
+    "examples": [
+      "Chuyên Viên Telesale/Chốt Đơn Khóa Học - Lương Cứng 11-17 Triệu + Hoa Hồng - Data Sẵn 100%",
+      "Nhân Viên Kinh Doanh / Hỗ Trợ Bán Hàng Tại Văn Phòng Quận 12 ( Data Có Sẵn - Thử Việc 100% Lương - Thu Nhập 10-20 Triệu/Tháng)",
+      "Nhân Viên Kinh Doanh/Tư Vấn Bất Động Sản - Lương Hấp Dẫn Từ 15 - 100 Triệu - Không Yêu Cầu Kinh Nghiệm  - Được Hỗ Trợ Data Khách Hàng Tiềm Năng",
+      "Business Data Analyst",
+      "Data Analyst"
+    ]
+  },
+  "Data Scientist": {
+    "count": 2,
+    "top_skills": [
+      "Python",
+      "Data Science",
+      "Java",
+      "SQL",
+      "Big Data",
+      "Deep Learning",
+      "Data Analysis",
+      "Tableau",
+      "Docker",
+      "AWS",
+      "LLM",
+      "RAG"
+    ],
+    "examples": [
+      "Data Scientist",
+      "DevOps (Machine Learning Operations)"
+    ]
+  },
+  "DevOps Engineer": {
+    "count": 2,
+    "top_skills": [
+      "AWS",
+      "Data Science",
+      "Communication",
+      "Python",
+      "Docker",
+      "Git",
+      "DevOps"
+    ],
+    "examples": [
+      "System Engineer - Upto 45M",
+      "DevOps Engineer"
+    ]
+  },
+  "Driver": {
+    "count": 2,
+    "top_skills": [
+      "Payroll",
+      "Policy",
+      "Communication"
+    ],
+    "examples": [
+      "Tài Xế Ban Giám Đốc (Phạm Hùng, Hà Nội)",
+      "Lái Xe Giao Hàng - Lương Upto 13 Triệu"
+    ]
+  },
+  "Finance": {
+    "count": 8,
+    "top_skills": [
+      "Communication",
+      "Excel",
+      "Audit",
+      "Negotiation",
+      "Customer Service",
+      "Business Development",
+      "Market Research",
+      "Contract Negotiation",
+      "Python",
+      "Java",
+      "JavaScript",
+      "TypeScript"
+    ],
+    "examples": [
+      "Risk Manager in Business Consulting Service (For Non-Financial Service Organization) - Hanoi Office",
+      "Business Development Executive (Experienced in Finance/saas)",
+      "Risk Senior in Business Consulting Service (For Non-Financial Service Organization) - Hanoi Office",
+      "Solutions Architect ( Banking / Finance )",
+      "Finance & Accounting Manager"
+    ]
+  },
+  "Frontend Developer": {
+    "count": 3,
+    "top_skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Git",
+      "Frontend",
+      "NodeJS",
+      "Backend",
+      "DevOps",
+      "Communication",
+      "Data Science"
+    ],
+    "examples": [
+      "Front End Developer (ReactJS, VueJS, HTML) - Tại Hà Nội",
+      "Frontend Reactjs Developer",
+      "(HN/HCM) Senior Frontend Engineer (JavaScript (ES6+))"
+    ]
+  },
+  "Full Stack Developer": {
+    "count": 1,
+    "top_skills": [
+      "Python",
+      "Java",
+      "JavaScript",
+      "React",
+      "SQL",
+      "AWS",
+      "Data Science",
+      "LLM",
+      "Backend",
+      "Frontend"
+    ],
+    "examples": [
+      "Full Stack Developer (Java, Springboot, React)"
+    ]
+  },
+  "General Accountant": {
+    "count": 25,
+    "top_skills": [
+      "Tax",
+      "AR/AP",
+      "VAT",
+      "MISA",
+      "Audit",
+      "Excel",
+      "Financial Reporting",
+      "Communication",
+      "Policy",
+      "Banking",
+      "Invoice",
+      "Payroll"
+    ],
+    "examples": [
+      "Kế Toán Tổng Hợp (Nữ; Lương Cơ Bản: 12 - 18 Triệu) Bình Thạnh - Đi Làm Ngay",
+      "Kế Toán Tổng Hợp, 2 Năm Kinh Nghiệm (Hà Nội & Hưng Yên)",
+      "Kế Toán Tổng Hợp (Nữ, Kinh Nghiệm 3 - 5 Năm) -  Lương 18 - 25 Triệu",
+      "Kế Toán Tổng Hợp",
+      "Chuyên Viên Kế Toán Tổng Hợp - Thuế, 3 Năm Kinh Nghiệm, Thu Nhập 12-18 Triệu, Tại Hà Nội"
+    ]
+  },
+  "Graphic Designer": {
+    "count": 3,
+    "top_skills": [
+      "Photoshop",
+      "Premiere Pro",
+      "After Effects",
+      "Communication",
+      "Illustrator",
+      "InDesign",
+      "Graphic Design",
+      "Content Marketing",
+      "Payroll",
+      "Social Media",
+      "Photography",
+      "Electrical Engineering"
+    ],
+    "examples": [
+      "Motion Graphic Designer / Thu Nhập Đến 25 Triệu / Từ 1 Năm Kinh Nghiệm / Quận 7, Hồ Chí Minh",
+      "Graphic Designer (Packaging)",
+      "Graphic Designer"
+    ]
+  },
+  "HR": {
+    "count": 25,
+    "top_skills": [
+      "Human Resources",
+      "Communication",
+      "Policy",
+      "Recruitment",
+      "Payroll",
+      "Office Management",
+      "Training",
+      "Construction",
+      "Operations",
+      "Tax",
+      "CRM",
+      "Excel"
+    ],
+    "examples": [
+      "Giám Đốc Hành Chính Nhân Sự / Yêu Cầu Thành Thạo Tiếng Trung / Tại Đan Phượng",
+      "Trưởng Phòng Hành Chính Nhân Sự/ HR Manager (Biết Tiếng Trung) - Lương Upto 40 Triệu/ Tháng - Tại Bình Dương, TP HCM",
+      "Trưởng Phòng Đào Tạo Nhân Sự",
+      "Trưởng Phòng Hành Chính Nhân Sự",
+      "Leader Sale/Trưởng Nhóm Kinh Doanh Lĩnh Vực Tư Vấn Tuyển Dụng Và Cung Ứng Nhân Sự (Thu Nhập Upto 70tr +++)"
+    ]
+  },
+  "Insurance Consultant": {
+    "count": 11,
+    "top_skills": [
+      "Communication",
+      "Customer Service",
+      "Contract Negotiation",
+      "Banking",
+      "Insurance Consulting",
+      "Lead Generation",
+      "Life Insurance",
+      "Negotiation",
+      "Policy",
+      "Construction",
+      "Digital Marketing"
+    ],
+    "examples": [
+      "Chuyên Viên Tư Vấn Tài Chính - Kênh Liên Kết Ngân Hàng Khu Vực Hà Nội/Thanh Hóa/Nghệ An/Khánh Hòa/Bình Định/Phú Yên/Đak Lak/Kiên Giang/Cà Mau",
+      "Nhân Viên Tư Vấn Tài Chính Trực Tuyến/Telesales  (Techcombank An Phú Quận 2)",
+      "Trưởng Phòng Kinh Doanh Khối Bảo Hiểm - HN-HCM",
+      "Giám Đốc Kinh Doanh Bảo Hiểm - Thu Nhập Đến 60 Triệu - Tại HN-HCM",
+      "Nhân Viên Quan Hệ Khách Hàng Doanh Nghiệp (Tư Vấn Tài Chính)"
+    ]
+  },
+  "Internal Accountant": {
+    "count": 7,
+    "top_skills": [
+      "AR/AP",
+      "Payroll",
+      "Tax",
+      "Banking",
+      "Invoice",
+      "VAT",
+      "Audit",
+      "SAP",
+      "Excel",
+      "MISA",
+      "Financial Reporting",
+      "Contract Negotiation"
+    ],
+    "examples": [
+      "Kế Toán Nội Bộ Tổng Hợp (> 2 Năm Kinh Nghiệm) - Tại Hoàng Mai, Hà Nội",
+      "Kế Toán Nội Bộ",
+      "Nhân Viên Kế Toán Nội Bộ (Công Nợ/Bán Hàng)",
+      "Nhân Viên Kế Toán Nội Bộ - Đi Làm Ngay",
+      "Kế Toán Nội Bộ (Biết tiếng Trung)"
+    ]
+  },
+  "Mobile Developer": {
+    "count": 1,
+    "top_skills": [
+      "AWS",
+      "Git",
+      "REST API",
+      "DevOps"
+    ],
+    "examples": [
+      "IOS Developer (Swift) / Từ 6 Tháng Kinh Nghiệm Code Swift Hoặc Objective-C | Thu Nhập Tới 30 Triệu"
+    ]
+  },
+  "Other": {
+    "count": 581,
+    "top_skills": [
+      "Communication",
+      "Payroll",
+      "Policy",
+      "Construction",
+      "Training",
+      "Electrical Engineering",
+      "Manufacturing",
+      "Human Resources",
+      "Operations",
+      "AutoCAD",
+      "Customer Service",
+      "Negotiation"
+    ],
+    "examples": [
+      "Nhân Viên Xử Lý Tín Dụng Thị Trường",
+      "Kỹ Sư Thiết Kế Cơ Khí",
+      "IT Security Lead",
+      "SAP Consultant (FICO) | Lương Lên Đến $3000 (Hồ Chí Minh, Hà Nội)",
+      "Talent Acquisition Specialist (Seasonal)"
+    ]
+  },
+  "Sales": {
+    "count": 162,
+    "top_skills": [
+      "Communication",
+      "Negotiation",
+      "Customer Service",
+      "Contract Negotiation",
+      "Payroll",
+      "Lead Generation",
+      "CRM",
+      "Policy",
+      "Business Development",
+      "Training",
+      "Health Insurance",
+      "Electrical Engineering"
+    ],
+    "examples": [
+      "Trưởng Phòng Kinh Doanh/ Sale Manager - Thương Hiệu Mỹ Phẩm C’ NewLab| Kinh Nghiệm 2 Năm | Hà Nội",
+      "Airfreight Sales Manager - Ho Chi Minh",
+      "Chuyên Viên Kinh Doanh Phát Triển Thị Trường (Kênh B2B) Cho Trung Tâm Anh Ngữ - Thu Nhập Hấp Dẫn - Hà Nội",
+      "Nhân Viên Kinh Doanh Nhãn Hàng Chăm Sóc Tóc Tại Salon Tóc,...",
+      "Nhân Viên Kinh Doanh Thị Trường"
+    ]
+  },
+  "Software Engineer": {
+    "count": 24,
+    "top_skills": [
+      "Mechanical Engineering",
+      "Communication",
+      "Manufacturing",
+      "AutoCAD",
+      "Python",
+      "Electrical Engineering",
+      "Data Science",
+      "Payroll",
+      "Health Insurance",
+      "Training",
+      "Operations",
+      "Policy"
+    ],
+    "examples": [
+      "Senior VoIP Engineer",
+      "Korean Bridge Software Engineer - Kỹ Sư Cầu Nối Tiếng Hàn",
+      "Postsale Network Engineer - Upto 35M",
+      "Unity Developer Intern (6M - 12M)",
+      "Postsale Security Engineer - Upto 35M"
+    ]
+  },
+  "Tax Accountant": {
+    "count": 7,
+    "top_skills": [
+      "Tax",
+      "Financial Reporting",
+      "VAT",
+      "AR/AP",
+      "Communication",
+      "Excel",
+      "Banking",
+      "Audit",
+      "Invoice",
+      "MISA",
+      "Payroll",
+      "Manufacturing"
+    ],
+    "examples": [
+      "Kế Toán Thuế, Thu Nhập 20 - 30 Triệu (Hà Nội)",
+      "Kế Toán Thuế (Giao Tiếp Được Tiếng Trung) / Từ 2 Năm Kinh Nghiệm / Thu Nhập Từ 15 Triệu / Tại Lakeview, Quận 2",
+      "Nhân Viên Tư Vấn Kế Toán Thuế ( Senior) _ Hà Nội _ Thu Nhập 15 - 23 Triệu",
+      "Kế Toán Thuế (Nữ, Kinh Nghiệm Từ 2 Năm) - Lương Từ 12-18 Triệu (Có Phụ Cấp)",
+      "Kế Toán Thuế/ Tax Accountant"
+    ]
+  },
+  "Teacher": {
+    "count": 16,
+    "top_skills": [
+      "Communication",
+      "Training",
+      "Policy",
+      "Construction",
+      "Payroll",
+      "Electrical Engineering",
+      "Python",
+      "Java",
+      "SQL",
+      "Artificial Intelligence",
+      "Photoshop",
+      "Illustrator"
+    ],
+    "examples": [
+      "Giảng Viên Khoa Điện - Điện Tử Tại Hà Nội",
+      "Giảng Viên Khoa Công Nghệ Thông Tin Tại Hà Nội",
+      "Giảng Viên Thiết Kế Đồ Họa",
+      "Giảng Viên Khoa Quản Trị Kinh Doanh Tại Hà Nội",
+      "Giáo Viên K12 - Tiểu Học/THCS/THPT - Dạy Online/Toàn Quốc (Toán/ Lý/ Hóa/ Văn/ Anh/ Sinh/ KHTN)"
+    ]
+  }
+}

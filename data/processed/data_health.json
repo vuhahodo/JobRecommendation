@@ -1,0 +1,41 @@
+{
+  "total_jobs": 996,
+  "source_files": [
+    "D:\\VKU\\DACN\\job-match-AI-web-main\\job-match-AI-web-main\\db_job_tuan.xlsx",
+    "D:\\VKU\\DACN\\job-match-AI-web-main\\job-match-AI-web-main\\jobs_vietnamworks.xlsx"
+  ],
+  "source_rows": {
+    "db_job_tuan.xlsx": 500,
+    "jobs_vietnamworks.xlsx": 496
+  },
+  "rows_before_url_dedupe": 996,
+  "rows_after_url_dedupe": 996,
+  "unique_job_ids": 996,
+  "duplicate_job_ids": [],
+  "roles": 24,
+  "top_roles": {
+    "Other": 581,
+    "Sales": 162,
+    "Accountant": 44,
+    "Customer Service": 27,
+    "General Accountant": 25,
+    "HR": 25,
+    "Data Analyst": 24,
+    "Software Engineer": 24,
+    "Teacher": 16,
+    "Business Analyst": 12
+  },
+  "top_locations": {
+    "Ho Chi Minh City": 403,
+    "Ha Noi": 397,
+    "Unknown": 112,
+    "Hai Phong": 20,
+    "Dong Nai": 11,
+    "Binh Duong": 11,
+    "Da Nang": 6,
+    "Can Tho": 3,
+    "Vinh": 2,
+    "Phuong Tu Son": 2
+  },
+  "jobs_without_skills": 44
+}
